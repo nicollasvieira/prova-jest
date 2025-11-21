@@ -1,0 +1,15 @@
+{
+  "name": "jest-prova",
+  "version": "1.0.0",
+  "main": "auth.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "jest": "^30.2.0"
+  }
+}
